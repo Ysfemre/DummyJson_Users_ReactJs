@@ -1,0 +1,6 @@
+.cards-root {
+  display: flex;
+  justify-content: center;
+  margin-top: 90px;
+  background-color: rgb(237, 237, 237);
+}
