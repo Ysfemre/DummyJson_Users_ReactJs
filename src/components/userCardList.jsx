@@ -1,6 +1,6 @@
 // UserCardList.jsx
 import UserCard from "./userCard";
-import "../css/userCardList.css";
+import "../css/UserCardList.css";
 
 export default function UserCardList({ users }) {
   return (
